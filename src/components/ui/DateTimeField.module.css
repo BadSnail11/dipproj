@@ -1,0 +1,128 @@
+.parts {
+  display: flex;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.part {
+  width: 100%;
+  min-width: 0;
+}
+
+.dateWrap {
+  position: relative;
+  flex: 1.5;
+  min-width: 0;
+}
+
+.date {
+  padding-right: 1.75rem;
+}
+
+.time {
+  flex: 0.85;
+  min-width: 4.6rem;
+}
+
+.calBtn {
+  position: absolute;
+  top: 50%;
+  right: 1px;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text-muted);
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.calBtn:hover,
+.calBtn[aria-expanded="true"] {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.popup {
+  position: fixed;
+  z-index: 60;
+  width: 252px;
+  padding: 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.calHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem;
+  margin-bottom: 0.3rem;
+}
+
+.month {
+  font-size: var(--font-ui);
+  font-weight: 650;
+  text-transform: capitalize;
+}
+
+.navBtn {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--card);
+  color: var(--text);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.navBtn:hover {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  color: var(--accent);
+}
+
+.weekdays,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.weekdays span {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  padding: 0.1rem 0 0.2rem;
+}
+
+.day {
+  height: 30px;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--text);
+  font-size: var(--font-ui);
+  cursor: pointer;
+}
+
+.day:hover {
+  background: color-mix(in srgb, var(--accent) 12%, var(--surface));
+}
+
+.today:not(.dayOn) {
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.dayOn,
+.dayOn:hover {
+  background: var(--accent);
+  color: var(--on-accent);
+}

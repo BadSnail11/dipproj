@@ -1,0 +1,97 @@
+.root {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  pointer-events: none;
+}
+
+.box {
+  position: relative;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.05rem;
+  flex-shrink: 0;
+  border: 1.5px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  transition:
+    background 0.12s ease,
+    border-color 0.12s ease,
+    box-shadow 0.12s ease;
+}
+
+.box::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.32rem;
+  height: 0.58rem;
+  margin: 0;
+  border: solid var(--on-accent);
+  border-width: 0 2.5px 2.5px 0;
+  /* оптический центр: галочка смещается вниз после rotate */
+  transform: translate(-50%, -62%) scale(0) rotate(45deg);
+  transform-origin: center;
+  opacity: 0;
+  transition:
+    transform 0.12s ease,
+    opacity 0.12s ease;
+}
+
+.input:checked + .box {
+  background: var(--accent);
+  border-color: var(--accent);
+}
+
+.input:checked + .box::after {
+  opacity: 1;
+  transform: translate(-50%, -62%) scale(1) rotate(45deg);
+}
+
+.input:focus-visible + .box {
+  outline: 2px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  outline-offset: 2px;
+}
+
+.root:hover .box {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.input:checked + .box:hover,
+.root:hover .input:checked + .box {
+  border-color: var(--accent);
+  filter: brightness(1.05);
+}
+
+.input:disabled + .box {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.label {
+  min-width: 0;
+  line-height: 1.35;
+  font-size: var(--font-body);
+  color: var(--text);
+}
+
+.compact .box {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.05rem;
+}
+
+.compact .label {
+  font-size: var(--font-ui);
+}

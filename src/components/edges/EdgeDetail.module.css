@@ -1,0 +1,380 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  flex: 1;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+.top {
+  flex-shrink: 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  border-radius: 0;
+  padding: 0.4rem 0.65rem;
+  box-shadow: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.85rem;
+}
+
+.topLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-left: auto;
+}
+
+.moreMetrics {
+  flex: 1 0 100%;
+}
+
+.moreMetrics .metrics {
+  margin-left: 0;
+}
+
+.metric {
+  width: 7rem;
+  flex: 0 0 7rem;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.metricLabel {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-bottom: 0.1rem;
+}
+
+.metricValue {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.work {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+}
+
+.state {
+  width: auto;
+  flex-basis: auto;
+  min-width: 7rem;
+}
+
+.stateValue {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.stateDot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: currentColor;
+  flex: 0 0 auto;
+}
+
+.state_ok .stateValue {
+  color: var(--state-ok);
+}
+
+.state_warn .stateValue {
+  color: var(--state-warn);
+}
+
+.state_bad .stateValue {
+  color: var(--state-bad);
+}
+
+.calls {
+  flex: 1 0 auto;
+  min-height: 12rem;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+}
+
+.pick {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 0;
+  padding: 0.25rem 0.65rem;
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 8%, var(--card));
+  font-size: var(--font-ui);
+}
+
+.pick button {
+  border: none;
+  background: transparent;
+  color: var(--accent);
+  font: inherit;
+  font-weight: 650;
+  padding: 0;
+  cursor: pointer;
+}
+
+.callBar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.55rem 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.callTitle {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.callCount {
+  margin-left: auto;
+  flex: 0 0 auto;
+  font-size: var(--font-ui);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.callSwitch {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.callSwitch button {
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text-muted);
+  border-radius: 999px;
+  font: inherit;
+  font-size: var(--font-ui);
+  padding: 0.2rem 0.65rem;
+  cursor: pointer;
+}
+
+.callOn {
+  color: var(--accent) !important;
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border)) !important;
+  background: color-mix(in srgb, var(--accent) 8%, var(--card)) !important;
+}
+
+.charts {
+  flex: 0 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: var(--surface);
+}
+
+.chartTitle {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+}
+
+.chart {
+  width: 100%;
+  height: 210px;
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.body {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) 1fr;
+  gap: 0;
+  overflow: hidden;
+}
+
+.spanPanel,
+.tracePanel {
+  background: var(--surface);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.spanPanel {
+  border-right: 1px solid var(--border);
+}
+
+.panelHead {
+  flex-shrink: 0;
+  padding: 0.4rem 0.65rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.panelHead h2 {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.panelHeadMeta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.spanScroll {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+.spanTable {
+  min-width: 42rem;
+}
+
+.spanHead,
+.spanItem {
+  display: grid;
+  grid-template-columns: minmax(6.5rem, 1fr) minmax(10rem, 2fr) minmax(7rem, 1.2fr) minmax(7rem, 1fr) minmax(6rem, 0.9fr);
+  align-items: center;
+  column-gap: 1.25rem;
+  padding: 0.5rem 0.85rem;
+}
+
+.spanHead {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.spanHead span:nth-child(4),
+.spanHead span:nth-child(5) {
+  text-align: right;
+}
+
+.spanList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.spanList li + li {
+  border-top: 1px solid var(--border);
+}
+
+.spanItem {
+  width: 100%;
+  text-decoration: none;
+  color: inherit;
+  font: inherit;
+  font-size: var(--font-ui);
+}
+
+.spanItem:hover {
+  background: color-mix(in srgb, var(--text) 4%, transparent);
+}
+
+.traceId {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.spanOp {
+  font-weight: 650;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.spanNum,
+.spanOk,
+.spanBad {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.spanOk {
+  color: var(--text-muted);
+}
+
+.spanBad {
+  color: var(--state-bad);
+  font-weight: 650;
+}
+
+.traceBody {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0.75rem 0.85rem;
+}
+
+.emptyTrace {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0;
+  padding: 0.65rem;
+}
+
+@media (max-width: 900px) {
+  .charts {
+    grid-template-columns: 1fr;
+  }
+
+  .body {
+    grid-template-columns: 1fr;
+    grid-template-rows: minmax(180px, 36%) 1fr;
+  }
+
+  .metrics {
+    margin-left: 0;
+    width: 100%;
+  }
+}

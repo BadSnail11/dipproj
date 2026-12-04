@@ -1,0 +1,213 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.listRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 7.75rem 8.75rem;
+  align-items: center;
+  gap: 0.65rem;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.45rem 0.65rem;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+
+.listRow:hover {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: color-mix(in srgb, var(--accent) 5%, var(--surface));
+}
+
+.listMain {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.listName,
+.listMain .meta {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.listName {
+  font-weight: 600;
+  font-size: var(--font-body);
+}
+
+.listMeta {
+  display: contents;
+}
+
+.meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  align-items: end;
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-2);
+  align-items: center;
+  margin-bottom: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.toolbar p {
+  margin: 0.15rem 0 0;
+  font-size: 11px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 2rem;
+  font-size: var(--font-ui);
+  font-weight: 650;
+  line-height: 1.2;
+  padding: 0.28rem 0.55rem;
+  white-space: nowrap;
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+}
+
+.statusActive {
+  background: color-mix(in srgb, var(--success) 14%, transparent);
+  color: var(--success);
+}
+
+.statusInvited {
+  background: color-mix(in srgb, var(--warning) 16%, transparent);
+  color: var(--warning);
+}
+
+.statusDisabled {
+  background: color-mix(in srgb, var(--error) 12%, transparent);
+  color: var(--error);
+}
+
+.inviteBox {
+  margin-top: var(--space-2);
+  padding: var(--space-2);
+  background: var(--card);
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+  font-family: var(--mono);
+  font-size: var(--font-ui);
+  word-break: break-all;
+}
+
+@media (max-width: 640px) {
+  .listRow {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .listMeta {
+    display: flex;
+    gap: 0.4rem;
+  }
+
+  .chip {
+    width: auto;
+    flex: 1;
+  }
+}
+
+.inviteFormBody {
+  margin-top: 0.15rem;
+}
+
+.modalRoot {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: grid;
+  place-items: center;
+  padding: var(--space-3);
+}
+
+.modalBackdrop {
+  position: absolute;
+  inset: 0;
+  border: none;
+  padding: 0;
+  margin: 0;
+  background: var(--scrim);
+  cursor: pointer;
+}
+
+.modal {
+  position: relative;
+  z-index: 1;
+  width: min(420px, 100%);
+  max-height: min(90vh, 600px);
+  overflow: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: var(--space-3);
+}
+
+.modalHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.modalHead h2 {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.modalClose {
+  border: none;
+  background: transparent;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 0 0.15rem;
+}
+
+.modalClose:hover {
+  color: var(--text);
+}
+
+.modalLead {
+  margin: 0.25rem 0 0.65rem;
+  font-size: 11px;
+  color: var(--text-muted);
+}

@@ -1,0 +1,177 @@
+:root {
+  --bg: #f0f2f5;
+  --surface: #ffffff;
+  --card: #f5f6f8;
+  --accent: #0a7680;
+  --accent-2: #0e7490;
+  --accent-3: #be123c;
+  --text: #1c1f26;
+  --text-muted: #5c6573;
+  --btn-primary: #0a7680;
+  --btn-secondary: #0f766e;
+  --success: #166534;
+  --warning: #854d0e;
+  --error: #be123c;
+  --border: #d5dae3;
+  --on-accent: #ffffff;
+  --field: #ffffff;
+  --shadow: 0 8px 24px rgba(22, 27, 38, 0.12);
+  --scrim: rgba(22, 27, 38, 0.4);
+  --radius: 4px;
+  --font: "IBM Plex Sans", "Segoe UI", "Source Sans 3", sans-serif;
+  --mono: "IBM Plex Mono", "Consolas", monospace;
+  --state-ok: #166534;
+  --state-warn: #854d0e;
+  --state-bad: #be123c;
+
+  --nav-h: 44px;
+  --control-h: 32px;
+  --font-ui: 14px;
+  --font-body: 15px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #14161e;
+  --surface: #1a1d27;
+  --card: #222632;
+  --accent: #2dd4bf;
+  --accent-2: #67e8f9;
+  --accent-3: #fb7185;
+  --text: #e8ecf2;
+  --text-muted: #939eaf;
+  --btn-primary: #2dd4bf;
+  --btn-secondary: #0e7490;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --error: #fb7185;
+  --border: #2e3444;
+  --on-accent: #042f2e;
+  --field: #12141c;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+  --scrim: rgba(0, 0, 0, 0.62);
+  --state-ok: #4ade80;
+  --state-warn: #fbbf24;
+  --state-bad: #fb7185;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: var(--font);
+  font-size: var(--font-body);
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--space-1);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 1.1rem;
+}
+
+h2 {
+  font-size: 1rem;
+}
+
+h3 {
+  font-size: 0.95rem;
+}
+
+p {
+  margin: 0 0 var(--space-2);
+  color: var(--text-muted);
+  font-size: var(--font-ui);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+input[type="checkbox"]:focus-visible,
+input[type="radio"]:focus-visible {
+  outline: none;
+}
+
+::placeholder {
+  color: color-mix(in srgb, var(--text-muted) 85%, transparent);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+  color: var(--text);
+}
+
+table {
+  font-variant-numeric: tabular-nums;
+}
+
+table tbody tr:hover td {
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

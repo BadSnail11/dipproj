@@ -1,0 +1,80 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-bottom: 0.65rem;
+}
+
+.fieldCompact {
+  margin-bottom: 0;
+  gap: 0.15rem;
+}
+
+.fieldCompact .label {
+  font-size: 11px;
+}
+
+.fieldCompact .control {
+  padding: 0.25rem 0.45rem;
+  font-size: var(--font-ui);
+  min-height: var(--control-h);
+}
+
+.labelLine {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--font-ui);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.hint {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.control {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.3rem 0.55rem;
+  min-height: var(--control-h);
+  background: var(--field);
+  color: var(--text);
+  font-size: var(--font-body);
+}
+
+.control:hover {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+
+.control:focus-visible {
+  border-color: var(--accent);
+}
+
+.controlError {
+  border-color: var(--error);
+}
+
+.error {
+  font-size: 11px;
+  color: var(--error);
+  margin: 0;
+}
+
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.65rem;
+  font-size: var(--font-ui);
+}
+
+.checkboxCompact {
+  margin-bottom: 0;
+  font-size: var(--font-ui);
+  padding-bottom: 0.1rem;
+}

@@ -1,0 +1,32 @@
+.note {
+  margin: 0 0 0.75rem;
+  color: var(--text-muted);
+  font-size: var(--font-ui);
+  line-height: 1.4;
+}
+
+.standCode {
+  margin: 0 0 0.75rem;
+  font-size: var(--font-ui);
+}
+
+.standCode b {
+  letter-spacing: 0.14em;
+  font-variant-numeric: tabular-nums;
+}
+
+.standCode span {
+  color: var(--text-muted);
+}
+
+.error {
+  margin: 0 0 0.65rem;
+  color: var(--error);
+  font-size: var(--font-ui);
+}
+
+.row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.4rem;
+}

@@ -1,0 +1,89 @@
+.frame {
+  margin: 0;
+}
+
+.plot {
+  position: relative;
+}
+
+.tip,
+.tipBelow {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  top: 0;
+  width: max-content;
+  max-width: 240px;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  padding: 0.4rem 0.55rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: var(--font-ui);
+  line-height: 1.35;
+}
+
+.tip {
+  transform: translate(-50%, calc(-100% - 10px));
+}
+
+.tipBelow {
+  transform: translate(-50%, 10px);
+}
+
+.tip strong,
+.tipBelow strong {
+  font-weight: 650;
+}
+
+.tip em,
+.tipBelow em {
+  font-style: normal;
+  font-weight: 650;
+  color: var(--accent);
+}
+
+.captionRow {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 0.25rem;
+}
+
+.hit,
+.hitOn {
+  fill: transparent;
+  cursor: pointer;
+}
+
+.hit:hover,
+.hit:focus-visible,
+.hitOn,
+.hitOn:hover {
+  fill: color-mix(in srgb, var(--accent) 14%, transparent);
+}
+
+.inspect {
+  fill: transparent;
+}
+
+.inspect:hover,
+.inspect:focus-visible {
+  fill: color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+.bar {
+  fill: var(--accent);
+  pointer-events: none;
+}
+
+.barOn {
+  fill: var(--accent);
+  stroke: var(--text);
+  stroke-width: 1.5;
+  pointer-events: none;
+}
