@@ -45,7 +45,7 @@ function base32Encode(data: Uint8Array): string {
   return out;
 }
 
-function base32Decode(input: string): Uint8Array {
+function base32Decode(input: string): Uint8Array<ArrayBuffer> {
   const clean = input.replace(/=+$/g, "").replace(/\s/g, "").toUpperCase();
   let bits = 0;
   let value = 0;
@@ -60,7 +60,9 @@ function base32Decode(input: string): Uint8Array {
       bits -= 8;
     }
   }
-  return Uint8Array.from(out);
+  const bytes = new Uint8Array(out.length);
+  bytes.set(out);
+  return bytes;
 }
 
 async function hotp(secret: string, counter: number): Promise<string> {
