@@ -53,7 +53,7 @@
   background: transparent;
   color: var(--text-muted);
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 15px;
   cursor: pointer;
   padding: 0.15rem 0.2rem;
   flex: none;
@@ -99,7 +99,7 @@
 .findCount {
   flex: none;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
   padding-right: 0.15rem;
 }
@@ -136,7 +136,7 @@
   gap: 0.25rem 1.1rem;
   padding: 0.35rem 0.85rem 0.45rem;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 15px;
   flex-shrink: 0;
 }
 
@@ -189,7 +189,7 @@
   padding: 0 0.15rem;
   color: var(--accent);
   font: inherit;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 650;
   cursor: pointer;
 }
@@ -261,7 +261,7 @@
   background: var(--surface);
   border-bottom: 1px solid var(--border);
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .axisLabel {
@@ -399,7 +399,7 @@
   padding: 0 0.2rem;
   border: 1px solid currentColor;
   border-radius: 3px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 650;
   line-height: 1;
   flex: none;
@@ -435,7 +435,7 @@
 
 .svc {
   font-weight: 700;
-  font-size: 13px;
+  font-size: 15px;
   flex: none;
 }
 
@@ -445,7 +445,7 @@
   text-overflow: ellipsis;
   white-space: nowrap;
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .pill {
@@ -454,7 +454,7 @@
   border-radius: 3px;
   padding: 0 0.28rem;
   color: var(--text-muted);
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.45;
 }
 
@@ -494,7 +494,7 @@
   top: 50%;
   z-index: 2;
   transform: translateY(-50%);
-  font-size: 12px;
+  font-size: 14px;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
   pointer-events: none;
@@ -525,18 +525,18 @@
 }
 
 .detailHead strong {
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .detailOp {
   color: var(--text-muted);
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .detailMeta {
   margin-left: auto;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .detailMeta b {
@@ -553,7 +553,7 @@
 .attrs div {
   display: flex;
   gap: 0.3rem;
-  font-size: 13px;
+  font-size: 15px;
 }
 
 .attrs dt {
@@ -575,7 +575,7 @@
   gap: 0.45rem;
   margin-top: 0.35rem;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .copyBtn {
@@ -584,7 +584,7 @@
   padding: 0;
   color: var(--accent);
   font: inherit;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 650;
   cursor: pointer;
 }

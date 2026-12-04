@@ -180,7 +180,7 @@ export function TraceSearchPage() {
                           x={PAD.left - 8}
                           y={y + 4}
                           textAnchor="end"
-                          fontSize={11}
+                          fontSize={13}
                           fill="var(--text-muted)"
                         >
                           {label}
@@ -207,7 +207,7 @@ export function TraceSearchPage() {
                   x={14}
                   y={PAD.top + plotH / 2}
                   textAnchor="middle"
-                  fontSize={11}
+                  fontSize={13}
                   fill="var(--text-muted)"
                   transform={`rotate(-90 14 ${PAD.top + plotH / 2})`}
                 >
@@ -217,7 +217,7 @@ export function TraceSearchPage() {
                   x={PAD.left + plotW / 2}
                   y={H - 8}
                   textAnchor="middle"
-                  fontSize={11}
+                  fontSize={13}
                   fill="var(--text-muted)"
                 >
                   порядок в таблице
@@ -235,7 +235,7 @@ export function TraceSearchPage() {
                         x={x}
                         y={PAD.top + plotH + 16}
                         textAnchor="middle"
-                        fontSize={11}
+                        fontSize={13}
                         fill="var(--text-muted)"
                       >
                         {idx + 1}

@@ -378,7 +378,7 @@ function ChartBars({
                       stroke="var(--border)"
                       strokeDasharray={tick === 0 ? undefined : "3 3"}
                     />
-                    <text x={pad.left - 6} y={y + 3} textAnchor="end" fontSize={11} fill="var(--text-muted)">
+                    <text x={pad.left - 6} y={y + 3} textAnchor="end" fontSize={13} fill="var(--text-muted)">
                       {tick}
                     </text>
                   </g>
@@ -396,7 +396,7 @@ function ChartBars({
                 x={12}
                 y={pad.top + plotH / 2}
                 textAnchor="middle"
-                fontSize={11}
+                fontSize={13}
                 fill="var(--text-muted)"
                 transform={`rotate(-90 12 ${pad.top + plotH / 2})`}
               >
@@ -406,7 +406,7 @@ function ChartBars({
                 x={pad.left + plotW / 2}
                 y={h - 8}
                 textAnchor="middle"
-                fontSize={11}
+                fontSize={13}
                 fill="var(--text-muted)"
               >
                 {xLabel}
@@ -464,7 +464,7 @@ function ChartBars({
                       x={x + slot / 2}
                       y={pad.top + plotH + 16}
                       textAnchor="middle"
-                      fontSize={11}
+                      fontSize={13}
                       fill="var(--text-muted)"
                     >
                       {item.label}

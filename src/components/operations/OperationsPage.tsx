@@ -263,7 +263,7 @@ function RedChart({
                   stroke="var(--border)"
                   strokeDasharray={tick === 0 ? undefined : "3 3"}
                 />
-                <text x={PAD.left - 8} y={y + 4} textAnchor="end" fontSize={11} fill="var(--text-muted)">
+                <text x={PAD.left - 8} y={y + 4} textAnchor="end" fontSize={13} fill="var(--text-muted)">
                   {formatMs(tick)}
                 </text>
               </g>
@@ -278,7 +278,7 @@ function RedChart({
                     key={`calls-${tick}`}
                     x={PAD.left + plotW + 8}
                     y={y + 4}
-                    fontSize={11}
+                    fontSize={13}
                     fill="var(--text-muted)"
                   >
                     {tick}
@@ -311,7 +311,7 @@ function RedChart({
                   x={x + slot / 2}
                   y={PAD.top + plotH + 16}
                   textAnchor="middle"
-                  fontSize={11}
+                  fontSize={13}
                   fill="var(--text-muted)"
                 >
                   {index + 1}
@@ -395,7 +395,7 @@ function LatencyChart({
                   stroke="var(--border)"
                   strokeDasharray={tick === 0 ? undefined : "3 3"}
                 />
-                <text x={PAD.left - 8} y={y + 4} textAnchor="end" fontSize={11} fill="var(--text-muted)">
+                <text x={PAD.left - 8} y={y + 4} textAnchor="end" fontSize={13} fill="var(--text-muted)">
                   {tick}
                 </text>
               </g>
@@ -423,7 +423,7 @@ function LatencyChart({
                   x={x + slot / 2}
                   y={PAD.top + plotH + 16}
                   textAnchor="middle"
-                  fontSize={11}
+                  fontSize={13}
                   fill="var(--text-muted)"
                 >
                   {formatMs(bin.fromMs)}
@@ -504,7 +504,7 @@ function AxisFrame({
         x={14}
         y={PAD.top + plotH / 2}
         textAnchor="middle"
-        fontSize={11}
+        fontSize={13}
         fill="var(--text-muted)"
         transform={`rotate(-90 14 ${PAD.top + plotH / 2})`}
       >
@@ -514,7 +514,7 @@ function AxisFrame({
         x={PAD.left + plotW / 2}
         y={H - 6}
         textAnchor="middle"
-        fontSize={11}
+        fontSize={13}
         fill="var(--text-muted)"
       >
         {xLabel}

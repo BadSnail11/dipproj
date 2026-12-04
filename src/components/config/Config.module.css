@@ -73,7 +73,7 @@
 
 .fact span {
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .ingest {
@@ -84,7 +84,7 @@
 
 .ingest code {
   font-family: var(--mono);
-  font-size: 13px;
+  font-size: 15px;
   color: var(--text);
 }
 

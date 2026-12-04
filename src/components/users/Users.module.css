@@ -82,7 +82,7 @@
 
 .toolbar p {
   margin: 0.15rem 0 0;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .chip {
@@ -208,6 +208,6 @@
 
 .modalLead {
   margin: 0.25rem 0 0.65rem;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-muted);
 }

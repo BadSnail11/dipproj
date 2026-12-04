@@ -367,7 +367,7 @@
 }
 
 .nodeLabel {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 650;
   fill: var(--text);
   font-family: var(--font);
@@ -396,7 +396,7 @@
 }
 
 .edgeLabelText {
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 650;
   fill: var(--text);
   font-family: var(--font);
@@ -511,7 +511,7 @@
 
 .nodeSearchEmpty {
   padding: 0.45rem 0.55rem;
-  font-size: 0.8rem;
+  font-size: 0.92rem;
   color: var(--text-muted);
 }
 
@@ -541,7 +541,7 @@
 }
 
 .nodeSearchId {
-  font-size: 0.72rem;
+  font-size: 0.84rem;
   color: var(--text-muted);
   font-family: var(--mono);
 }
@@ -584,7 +584,7 @@
 }
 
 .meta {
-  font-size: 0.78rem;
+  font-size: 0.9rem;
   color: var(--text-muted);
 }
 

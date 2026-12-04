@@ -150,7 +150,7 @@
   display: inline-block;
   padding: 0.05rem 0.4rem;
   border-radius: 999px;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 650;
   background: color-mix(in srgb, var(--text) 8%, var(--surface));
   color: var(--text-muted);
@@ -366,7 +366,7 @@
 }
 
 .kind {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 
@@ -405,7 +405,7 @@
 }
 
 .noteMeta {
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-muted);
 }
 

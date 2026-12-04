@@ -61,7 +61,7 @@
 .fact span {
   display: block;
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .fact b {

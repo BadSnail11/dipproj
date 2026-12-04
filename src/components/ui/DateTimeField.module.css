@@ -98,7 +98,7 @@
 
 .weekdays span {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   color: var(--text-muted);
   padding: 0.1rem 0 0.2rem;
 }
